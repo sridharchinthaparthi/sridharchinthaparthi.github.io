@@ -1,4 +1,5 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://chinthaparthisridhar.in/sitemap.xml
+Sitemap: https://sridharchinthaparthi.github.io/sitemap.xml
