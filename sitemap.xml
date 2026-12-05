@@ -1,23 +1,47 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main Portfolio -->
   <url>
-    <loc>https://chinthaparthisridhar.in/</loc>
+    <loc>https://sridharchinthaparthi.github.io/</loc>
     <priority>1.00</priority>
   </url>
-  <url>
-    <loc>https://chinthaparthisridhar.in/git</loc>
-  </url>
-  <url>
-    <loc>https://chinthaparthisridhar.in/python</loc>
-  </url>
-  <url>
-    <loc>https://chinthaparthisridhar.in/linux/</loc>
-  </url>
-  <url>
-    <loc>https://chinthaparthisridhar.in/money/</loc>
-  </url>
-  <url>
-    <loc>https://chinthaparthisridhar.in/job/</loc>
-  </url>
-</urlset>
 
+  <!-- Git Cheat Sheet -->
+  <url>
+    <loc>https://sridharchinthaparthi.github.io/gitcheatsheat/</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Python Quiz -->
+  <url>
+    <loc>https://sridharchinthaparthi.github.io/pythonquiz/</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Linux Cheat Sheet -->
+  <url>
+    <loc>https://sridharchinthaparthi.github.io/linux/</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Job Openings -->
+  <url>
+    <loc>https://sridharchinthaparthi.github.io/job/</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- SQL Practice -->
+  <url>
+    <loc>https://sridharchinthaparthi.github.io/sql/</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Temple Tracker -->
+  <url>
+    <loc>https://sridharchinthaparthi.github.io/templelog/</loc>
+    <priority>0.70</priority>
+  </url>
+
+</urlset>
